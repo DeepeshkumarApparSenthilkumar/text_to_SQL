@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+google-generativeai
+sqlalchemy
+psycopg2-binary
+pymysql
+python-dotenv
